@@ -191,3 +191,5 @@ pamplejuce_add_benchmarks()
 
 # Output some config for CI (like our PRODUCT_NAME)
 include(GitHubENV)
+
+target_sources(Benchmarks PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/benchmarks/PerfBenchmarks.cpp)

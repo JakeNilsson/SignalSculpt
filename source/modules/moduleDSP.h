@@ -143,6 +143,7 @@ public:
     }
 
     void process() noexcept {
+        recalcOutputChannels();
         for (auto& port : inputs)
             for (auto& cable : port) {
                 cable.smoothedMod.setTargetValue (static_cast<float> (cable.mod.load (std::memory_order_relaxed)));
