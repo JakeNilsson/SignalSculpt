@@ -85,8 +85,9 @@ void ConnectionOverlay::beginConnection(OutJack &outJack, bool isInCanvas) {
     isDragging = true;
     liveConnection.isStartInCanvas = isInCanvas;
 
-    liveConnection.startPt = centerOf (outJack);
-    liveConnection.startJack = &outJack;
+    liveConnection.startJack       = &outJack;
+    liveConnection.startPt         = centerOf (outJack);
+    liveConnection.isStartInCanvas = canvasContainer.isParentOf (&outJack);
 
     liveConnection.isConnectionShown = true;
     liveConnection.connectionColor = colors.getColor(ThemeColors::visuals);
@@ -101,11 +102,7 @@ void ConnectionOverlay::beginConnection(OutJack &outJack, bool isInCanvas) {
 void ConnectionOverlay::updateConnection(juce::Point<float> cursorLoc) {
     liveConnection.connectionPath.clear();
 
-    if (liveConnection.isStartInCanvas) {
-        liveConnection.endPt = getLocalPoint (nullptr, cursorLoc);
-    } else {
-        liveConnection.endPt = cursorLoc;
-    }
+    liveConnection.endPt = getLocalPoint (nullptr, cursorLoc);
 
     liveConnection.connectionPath.startNewSubPath(liveConnection.startPt);
     liveConnection.connectionPath.lineTo(liveConnection.endPt);
@@ -129,39 +126,31 @@ void ConnectionOverlay::endConnection() {
 
     for (const auto& inJack : inJacks) {
         if (inJack->getHovering()) {
-            bool repeat = false;
-            liveConnection.endPt = centerOf (*inJack);
+            const bool alreadyConnected = std::ranges::any_of (connections, [&] (const Connection& c) {
+                return c.startJack == liveConnection.startJack && c.endJack == inJack;
+            });
 
-            for (const auto& connection : connections) {
-                if (connection.startPt == liveConnection.startPt &&
-                    connection.endPt == liveConnection.endPt) {
-                    liveConnection.connectionPath.clear();
-                    liveConnection.isConnectionShown = false;
-                    repaint();
+            if (! alreadyConnected) {
+                liveConnection.endJack       = inJack;
+                liveConnection.endPt         = centerOf (*inJack);
+                liveConnection.isEndInCanvas = canvasContainer.isParentOf (inJack);
 
-                    repeat = true;
-                }
-            }
-
-            if (repeat) {} else {
-                liveConnection.endJack = inJack;
                 liveConnection.startJack->incrementNumConnections();
-                liveConnection.connectionPath.startNewSubPath(liveConnection.startPt);
-                liveConnection.connectionPath.lineTo(liveConnection.endPt);
+                liveConnection.connectionPath.clear();
+                liveConnection.connectionPath.startNewSubPath (liveConnection.startPt);
+                liveConnection.connectionPath.lineTo (liveConnection.endPt);
 
                 highlightedConnections.clear();
-                connections.push_back(liveConnection);
+                connections.push_back (liveConnection);
 
-                if (connectDSP) {
-                    connectDSP(liveConnection.startJack->getID(),
-                               liveConnection.startJack->getPort(),
-                               inJack->getID(), inJack->getPort());
-                }
+                if (connectDSP)
+                    connectDSP (liveConnection.startJack->getID(), liveConnection.startJack->getPort(),
+                                inJack->getID(), inJack->getPort());
             }
         }
 
-        inJack->setConnecting(false);
-        inJack->setHovering(false);
+        inJack->setConnecting (false);
+        inJack->setHovering (false);
     }
 
     repaint();
@@ -320,16 +309,13 @@ void ConnectionOverlay::rebuildHighlights()
     auto* sel = highlightedConnections[selection];
     sel->isSelected = true;
 
-    auto topLeft = sel->startJack->getScreenBounds().getTopLeft();
-    if (sel->isStartInCanvas)
-        topLeft = getLocalPoint(nullptr, topLeft);
+    const auto jackArea = getLocalArea (sel->startJack, sel->startJack->getLocalBounds());
 
-    if (isInView(sel->startPt) || !sel->isStartInCanvas) {
-        modulationSlider.setBounds(topLeft.x, topLeft.y,
-                                   sel->startJack->getWidth(), sel->startJack->getHeight());
-        modulationSlider.setValue(sel->modAmount, juce::dontSendNotification);
-        modulationSlider.setColour(juce::Slider::rotarySliderFillColourId, colors.getColor(ThemeColors::visuals));
-        modulationSlider.setVisible(true);
+    if (isInView (sel->startPt) || ! sel->isStartInCanvas) {
+        modulationSlider.setBounds (jackArea);
+        modulationSlider.setValue (sel->modAmount, juce::dontSendNotification);
+        modulationSlider.setColour (juce::Slider::rotarySliderFillColourId, colors.getColor (ThemeColors::visuals));
+        modulationSlider.setVisible (true);
     }
 
     repaint();

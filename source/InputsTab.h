@@ -126,7 +126,7 @@ public:
         inputsFont = juce::Font(fontOptions);
 
         audIn.onDragStart = [this] (OutJack& outJack, const juce::MouseEvent&) {
-            overlay.beginConnection (outJack, true);
+            overlay.beginConnection (outJack, false);
         };
 
         audIn.onDrag = [this] (const juce::Point<float> mousePos) {
@@ -138,7 +138,7 @@ public:
         };
 
         noteIn.onDragStart = [this] (OutJack& outJack, const juce::MouseEvent&) {
-            overlay.beginConnection (outJack, true);
+            overlay.beginConnection (outJack, false);
         };
 
         noteIn.onDrag = [this] (const juce::Point<float> mousePos) {
@@ -150,7 +150,7 @@ public:
         };
 
         gateIn.onDragStart = [this] (OutJack& outJack, const juce::MouseEvent&) {
-            overlay.beginConnection (outJack, true);
+            overlay.beginConnection (outJack, false);
         };
 
         gateIn.onDrag = [this] (const juce::Point<float> mousePos) {
