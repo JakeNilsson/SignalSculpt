@@ -1,0 +1,169 @@
+\relax 
+\citation{pritchett2009silence}
+\citation{holmes2012electronic}
+\citation{pinch1998social,pinch2004analog}
+\citation{moog1965voltage}
+\citation{doepfer_a100_tech}
+\citation{kitzmann2022modular}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction}{1}{}\protected@file@percent }
+\citation{wang2012history,mathews1963digital}
+\citation{noauthor_csound_nodate}
+\citation{noauthor_vcv_nodate}
+\citation{noauthor_vcv_nodate}
+\citation{noauthor_vcv_nodate,noauthor_cardinal_nodate}
+\citation{noauthor_vital_nodate}
+\citation{noauthor_vital_nodate}
+\citation{noauthor_xferrecordscom_nodate}
+\citation{noauthor_vital_nodate,williams_matt_2025}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces A portion of the VCV Rack UI with several modules connected with colorful patch cables \cite  {noauthor_vcv_nodate}. Cardinal looks largely the same.}}{2}{}\protected@file@percent }
+\newlabel{fig:vcv}{{1}{2}{}{figure.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Related Works}{2}{}\protected@file@percent }
+\newlabel{sec:RelatedWorks}{{II}{2}{}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Cardinal and VCV Rack}{2}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces A portion of the Vital UI with freshly initialized settings aside from a fine pitch modulation from LFO 1 to showcase the modulation amount knob \cite  {noauthor_vital_nodate}.}}{2}{}\protected@file@percent }
+\newlabel{fig:vital}{{2}{2}{}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Vital and Serum}{2}{}\protected@file@percent }
+\citation{noauthor_kilohearts_nodate}
+\citation{noauthor_kilohearts_nodate}
+\citation{noauthor_kilohearts_nodate}
+\citation{noauthor_grid_nodate}
+\citation{noauthor_grid_nodate}
+\citation{noauthor_grid_nodate}
+\citation{noauthor_home_nodate}
+\citation{noauthor_home_nodate}
+\citation{noauthor_juce-frameworkjuce_nodate}
+\citation{noauthor_product_nodate}
+\citation{clap_juce_extensions}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces A portion of the Phase Plant UI with freshly initialized settings displaying its generators, effects, and modulators sections alongside some global settings throughout \cite  {noauthor_kilohearts_nodate}.}}{3}{}\protected@file@percent }
+\newlabel{fig:phaseplant}{{3}{3}{}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-C}}Phase Plant}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-D}}Bitwig's The Grid}{3}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces A portion of Bitwig's The Grid, displaying a few active modules with several colorful patch cable connections \cite  {noauthor_grid_nodate}.}}{3}{}\protected@file@percent }
+\newlabel{fig:grid}{{4}{3}{}{figure.4}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Development Framework}{3}{}\protected@file@percent }
+\newlabel{sec:Framework}{{III}{3}{}{section.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces The SignalSculpt UI, showing all currently implemented module types (Envelope, Wave, and Filter) and highlighting a single connection made (out of several currently active) to make the modulation amount viewable (situated on the NOTE output jack).}}{4}{}\protected@file@percent }
+\newlabel{fig:signalsculpt}{{5}{4}{}{figure.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Functionality}{4}{}\protected@file@percent }
+\newlabel{sec:Functionality}{{IV}{4}{}{section.4}{}}
+\newlabel{fig:slider-standard}{{6a}{5}{}{subfigure.6.1}{}}
+\newlabel{sub@fig:slider-standard}{{(a)}{a}}
+\newlabel{fig:slider-circle-indic}{{6b}{5}{}{subfigure.6.2}{}}
+\newlabel{sub@fig:slider-circle-indic}{{(b)}{b}}
+\newlabel{fig:slider-line-indic}{{6c}{5}{}{subfigure.6.3}{}}
+\newlabel{sub@fig:slider-line-indic}{{(c)}{c}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces The \texttt  {SiScSlider} indicator variants.}}{5}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(a)}{\ignorespaces {Standard slider}}}{5}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(b)}{\ignorespaces {Circle indicators}}}{5}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {subfigure}{\numberline{(c)}{\ignorespaces {Line indicators}}}{5}{}\protected@file@percent }
+\newlabel{fig:sliders}{{6}{5}{}{figure.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Internal Structure}{5}{}\protected@file@percent }
+\newlabel{sec:Internal}{{V}{5}{}{section.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Visual Architecture}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-A}1}Theme}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-A}2}InJacks and OutJacks}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-A}3}SiScSlider and SiScComboBox}{5}{}\protected@file@percent }
+\newlabel{sec:Module}{{\mbox  {V-A}4}{5}{}{subsubsection.5.1.4}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-A}4}Module}{5}{}\protected@file@percent }
+\newlabel{sec:Overlay}{{\mbox  {V-A}5}{5}{}{subsubsection.5.1.5}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-A}5}ConnectionOverlay}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Audio Architecture}{6}{}\protected@file@percent }
+\newlabel{sec:ModuleDSP}{{\mbox  {V-B}1}{6}{}{subsubsection.5.2.1}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-B}1}ModuleDSP}{6}{}\protected@file@percent }
+\newlabel{sec:SignalGraph}{{\mbox  {V-B}2}{6}{}{subsubsection.5.2.2}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-B}2}SignalGraph}{6}{}\protected@file@percent }
+\citation{noauthor_stdfunction_nodate}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Connection Architecture}{7}{}\protected@file@percent }
+\newlabel{sec:ConnArc}{{\mbox  {V-C}}{7}{}{subsection.5.3}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-C}1}ModuleHandler}{7}{}\protected@file@percent }
+\newlabel{sec:ModuleIDs}{{\mbox  {V-C}2}{7}{}{subsubsection.5.3.2}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-C}2}ModuleIDs}{7}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-C}3}Canvas Module Spawning}{7}{}\protected@file@percent }
+\newlabel{sec:threading}{{\mbox  {V-C}4}{7}{}{subsubsection.5.3.4}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {V-C}4}Thread-Safe Communication}{7}{}\protected@file@percent }
+\citation{chowning1973synthesis}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Module DSP}{8}{}\protected@file@percent }
+\newlabel{sec:DSPImplementations}{{VI}{8}{}{section.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-A}}Wave}{8}{}\protected@file@percent }
+\newlabel{sec:wave}{{\mbox  {VI-A}}{8}{}{subsection.6.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces One cycle of each waveform generated by the Wave module.}}{8}{}\protected@file@percent }
+\newlabel{fig:waveforms}{{7}{8}{}{figure.7}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-A}1}Frequency and Phase Modulation}{8}{}\protected@file@percent }
+\citation{juce_adsr}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-B}}Envelope}{9}{}\protected@file@percent }
+\newlabel{sec:envelope}{{\mbox  {VI-B}}{9}{}{subsection.6.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces The DAHDSR envelope. Each stage's length is user-set; sustain lasts until the gate turns off.}}{9}{}\protected@file@percent }
+\newlabel{fig:dahdsr}{{8}{9}{}{figure.8}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-B}1}\texttt  {DAHDSRChanged()} and \texttt  {setDAHDSR()}}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-B}2}\texttt  {gateOn()} and \texttt  {gateOff()}}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VI-B}3}\texttt  {getNextValue()}}{9}{}\protected@file@percent }
+\citation{zavalishin2020va}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Magnitude response of the low-, band-, and high-pass outputs at a 1\,kHz cutoff with resonance $Q = 2$ ($f_s = 44.1$\,kHz).}}{10}{}\protected@file@percent }
+\newlabel{fig:filter}{{9}{10}{}{figure.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VI-C}}Filter}{10}{}\protected@file@percent }
+\newlabel{sec:filter}{{\mbox  {VI-C}}{10}{}{subsection.6.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Measured outputs of each wave taken at middle C (261.63 Hz) and overlaid onto expected output from mathematical models mentioned in Section~\ref {sec:wave}.}}{10}{}\protected@file@percent }
+\newlabel{fig:waveVerification}{{10}{10}{}{figure.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Evaluation}{10}{}\protected@file@percent }
+\newlabel{sec:Evaluation}{{VII}{10}{}{section.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-A}}Accuracy}{10}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Measured outputs of an envelope with every time-based parameter set to 1 second (with sustain at 50\%) and overlaid onto expected output from mathematical models (with these same settings) mentioned in Section~\ref {sec:envelope}.}}{11}{}\protected@file@percent }
+\newlabel{fig:envVerification}{{11}{11}{}{figure.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VII-B}}Performance}{11}{}\protected@file@percent }
+\newlabel{sec:perf}{{\mbox  {VII-B}}{11}{}{subsection.7.2}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VII-B}1}Cost per Module}{11}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Magnitude response curves of 10-second white noise input processed through low-pass, band-pass, and high-pass filters with cutoff set to 425 Hz and resonance set to 0.8, overlaid onto expected output from mathematical models (with these same settings) mentioned in Section~\ref {sec:filter}.}}{11}{}\protected@file@percent }
+\newlabel{fig:filterVerification}{{12}{11}{}{figure.12}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VII-B}2}Scaling with Patch Size}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {\mbox  {VII-B}3}Block Size and Sample Rate}{11}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces Time added per output sample by each module, measured at 44.1~kHz with 512-sample blocks. ``Engine'' is the cost of the signal graph with no modules. With one voice the Envelope's gate is unconnected, so it is idle.}}{12}{}\protected@file@percent }
+\newlabel{fig:perf_modules}{{13}{12}{}{figure.13}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Limitations}{12}{}\protected@file@percent }
+\newlabel{sec:Limitations}{{VIII}{12}{}{section.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-A}}Engine Performance}{12}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-B}}Sound Generation}{12}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces Share of the real-time budget used by 1 to 32 copies of a voice patch (Wave, Filter, and Envelope) at 44.1~kHz with 512-sample blocks.}}{12}{}\protected@file@percent }
+\newlabel{fig:perf_scaling}{{14}{12}{}{figure.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-C}}Modulation and Control}{12}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-D}}Usability}{12}{}\protected@file@percent }
+\citation{valimaki2007antialiasing}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {VIII-E}}Robustness and Host Integration}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IX}Future Work}{13}{}\protected@file@percent }
+\newlabel{sec:Future}{{IX}{13}{}{section.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IX-A}}Engine Performance}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IX-B}}Sound Generation}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IX-C}}Modulation and Control}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IX-D}}Usability}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {IX-E}}Robustness and Host Integration}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {X}Conclusion}{13}{}\protected@file@percent }
+\newlabel{sec:Conclusion}{{X}{13}{}{section.10}{}}
+\bibstyle{IEEEtran}
+\bibdata{references}
+\bibcite{pritchett2009silence}{1}
+\bibcite{holmes2012electronic}{2}
+\bibcite{pinch1998social}{3}
+\bibcite{pinch2004analog}{4}
+\bibcite{moog1965voltage}{5}
+\bibcite{doepfer_a100_tech}{6}
+\bibcite{kitzmann2022modular}{7}
+\bibcite{wang2012history}{8}
+\bibcite{mathews1963digital}{9}
+\bibcite{noauthor_csound_nodate}{10}
+\bibcite{noauthor_vcv_nodate}{11}
+\bibcite{noauthor_cardinal_nodate}{12}
+\bibcite{noauthor_vital_nodate}{13}
+\bibcite{noauthor_xferrecordscom_nodate}{14}
+\bibcite{williams_matt_2025}{15}
+\bibcite{noauthor_kilohearts_nodate}{16}
+\bibcite{noauthor_grid_nodate}{17}
+\bibcite{noauthor_home_nodate}{18}
+\bibcite{noauthor_juce-frameworkjuce_nodate}{19}
+\bibcite{noauthor_product_nodate}{20}
+\bibcite{clap_juce_extensions}{21}
+\bibcite{noauthor_stdfunction_nodate}{22}
+\bibcite{chowning1973synthesis}{23}
+\bibcite{juce_adsr}{24}
+\bibcite{zavalishin2020va}{25}
+\bibcite{valimaki2007antialiasing}{26}
+\@writefile{toc}{\contentsline {section}{References}{14}{}\protected@file@percent }
+\gdef \@abspage@last{14}
