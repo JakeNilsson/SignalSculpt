@@ -45,6 +45,11 @@ R.~A. Moog, ``Voltage-controlled electronic music modules,'' \emph{Journal of th
 \bibitem{kitzmann2022modular}
 A.~Kitzmann and C.~Thor{\'e}n, ``The modular journey: Uncovering analogue aesthetics in digital landscapes,'' \emph{Organised Sound}, vol.~27, no.~1, pp. 44--54, 2022.
 
+\bibitem{signalsculpt_repo}
+\BIBentryALTinterwordspacing
+J.~Nilsson, ``{SignalSculpt}: A software modular synthesizer,'' 2026, source code. Accessed: Dec. 2, 2026. [Online]. Available: \url{https://github.com/JakeNilsson/SignalSculpt}
+\BIBentrySTDinterwordspacing
+
 \bibitem{wang2012history}
 G.~Wang, ``A history of programming and music,'' in \emph{The {Cambridge} Companion to Electronic Music}, N.~Collins and J.~d'Escrivan, Eds.\hskip 1em plus 0.5em minus 0.4em\relax Cambridge, U.K.: Cambridge University Press, 2007, pp. 55--71.
 

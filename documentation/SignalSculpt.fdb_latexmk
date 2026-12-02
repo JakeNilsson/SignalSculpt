@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex SignalSculpt"] 1796192381.79308 "SignalSculpt.aux" "SignalSculpt.bbl" "SignalSculpt" 1796192382.6594 0
-  "./references.bib" 1796192381.61146 6517 e736a4466fd1d5000b3c61bba070aaee ""
+["bibtex SignalSculpt"] 1796193910.84306 "SignalSculpt.aux" "SignalSculpt.bbl" "SignalSculpt" 1796193911.78475 0
+  "./references.bib" 1796193776.9728 6760 682b51118f92b22113b595ad6367cfc6 ""
   "/usr/local/texlive/2024/texmf-dist/bibtex/bst/ieeetran/IEEEtran.bst" 1440712899 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
-  "SignalSculpt.aux" 1796192382.41547 14414 feaa8512ebcd1af62d0d7863b82cdb52 "pdflatex"
+  "SignalSculpt.aux" 1796193911.50635 14448 ebe35a6e6a8ff107a0b602ea50b890bd "pdflatex"
   (generated)
   "SignalSculpt.bbl"
   "SignalSculpt.blg"
   (rewritten before read)
-["pdflatex"] 1796192381.88817 "/home/broski/Documents/Dev/Audio Dev/SignalSculpt/documentation/SignalSculpt.tex" "SignalSculpt.pdf" "SignalSculpt" 1796192382.65953 0
-  "/home/broski/Documents/Dev/Audio Dev/SignalSculpt/documentation/SignalSculpt.tex" 1796192346.65314 77816 f35b5470cda37b75d6b0b3f46328a07d ""
+["pdflatex"] 1796193910.9602 "/home/broski/Documents/Dev/Audio Dev/SignalSculpt/documentation/SignalSculpt.tex" "SignalSculpt.pdf" "SignalSculpt" 1796193911.78494 0
+  "/home/broski/Documents/Dev/Audio Dev/SignalSculpt/documentation/SignalSculpt.tex" 1796193909.8622 77887 3a890064d9a7c0d0a8c06ffa53d33728 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2024/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2024/texmf-dist/fonts/tfm/adobe/courier/pcrr7t.tfm" 1136768653 960 379cc0019370a9e0208a0a3f949f847a ""
@@ -90,9 +90,9 @@
   "/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1732146067 5476123 0aaf5f0b94d004f6c94b5aad0957af23 ""
   "/usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt" 1732146122 3343017 5907d2a089d2bd102cac76681a61d933 ""
   "/usr/local/texlive/2024/texmf.cnf" 1732146063.33504 455 5b996dcaa0eb4ef14a83b026bc0a008c ""
-  "SignalSculpt.aux" 1796192382.41547 14414 feaa8512ebcd1af62d0d7863b82cdb52 "pdflatex"
-  "SignalSculpt.bbl" 1796192381.88448 6874 71e5a70a1a6451a5750620c83641ee60 "bibtex SignalSculpt"
-  "SignalSculpt.tex" 1796192346.65314 77816 f35b5470cda37b75d6b0b3f46328a07d ""
+  "SignalSculpt.aux" 1796193911.50635 14448 ebe35a6e6a8ff107a0b602ea50b890bd "pdflatex"
+  "SignalSculpt.bbl" 1796193910.95636 7139 fe8690bd9e89cff51a4bf0726d477962 "bibtex SignalSculpt"
+  "SignalSculpt.tex" 1796193909.8622 77887 3a890064d9a7c0d0a8c06ffa53d33728 ""
   "figures/DAHDSR.pdf" 1796089275.41875 15122 c5e5c5dfc338c95494d539ff4d9a7661 ""
   "figures/Phaseplant.jpg" 1796080740.28032 50909 6621a9779dc426c89b480b347a8e398d ""
   "figures/SignalSculpt.png" 1796084200.84571 147976 9822c25e7165c0bb769da1013c9149e2 ""
